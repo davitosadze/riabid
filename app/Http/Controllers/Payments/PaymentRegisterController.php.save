@@ -1,0 +1,90 @@
+<?php
+
+namespace App\Http\Controllers\Payments;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+use Zorb\BOGPayment\Facades\BOGPayment;
+use App\Orders;
+use App\Artwork;
+use App\OrderItems;
+use Illuminate\Support\Facades\Mail;
+
+
+class PaymentRegisterController extends Controller
+{
+    public function __invoke(Request $req)
+    {
+        // chek that http authentication is correct
+        BOGPayment::checkAuth();
+
+        // check if you are getting request from allowed ip
+        BOGPayment::checkIpAllowed();
+
+        // check if provided signature matches certificate
+	    // BOGPayment::checkSignature('register');
+       
+
+        // check if you can find order with provided id
+        $order_id = $req->o_order_id;
+        $order = Orders::find($order_id);
+    
+        if (!$order) {
+            BOGPayment::sendError('check', 'Order couldn\'t be found with provided id');
+        }
+
+        $trx_id = $req->trx_id;
+        $result_code = $req->result_code;
+
+        if (empty($result_code)) {
+            BOGPayment::sendError('register', 'Result code has not been provided');
+        }
+    
+        if ((int)$result_code === 1) {
+            $order->status = 1;
+            $order->save();
+            $orderItems = OrderItems::where("order_id", $order_id)->get();
+            foreach($orderItems as $item) {
+                $artwork = Artwork::find($item->artwork_id);
+                $artwork->is_sold = 1;
+                $artwork->save();
+
+                $user = User::find($artwork->user_id);
+                $name = $user->name;
+
+                $artwork_name = $artwork->title;
+
+                
+                $email = $user->email;
+
+                $subjectSold = "Artwork Sold";
+
+                Mail::send('email.sold', ['name' => $name, 'artwork_name' => $artwork_name],
+                    function($mail) use ($email, $name, $subjectSold){
+                        $mail->from(getenv('MAIL_FROM_ADDRESS'), "RiaBid");
+                        $mail->to($email, $name);
+                        $mail->subject($subject);
+                    });
+
+                $subjectBuy = "You successfully bought artwork";
+                $buyUser = User::find($artwork->owner);
+                $buyEmail = $buyUser->email;
+                $buyName = $buyUser->name;
+
+                Mail::send('email.buy', ['name' => $name, 'artwork_name' => $artwork_name],
+                    function($mail) use ($buyEmail, $buyName, $subjectBuy){
+                        $mail->from(getenv('MAIL_FROM_ADDRESS'), "RiaBid");
+                        $mail->to($buyEmail, $buyName);
+                        $mail->subject($subjectBuy);
+                    });
+
+
+            }
+        } else {
+            // payment has been failed
+        }
+
+        // send success response
+        BOGPayment::sendSuccess('register');
+    }
+}

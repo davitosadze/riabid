@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Http\Controllers\Admin;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+use App\Subscriptions;
+
+class SubscriptionController extends Controller
+{
+    public function index() {
+    	$subscriptions = Subscriptions::orderBy("id", "desc")->get();
+
+    	return view("admin.subscriptions.index", compact("subscriptions"));
+    }
+}

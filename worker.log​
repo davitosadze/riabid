@@ -1,0 +1,901 @@
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Boo
+   ErrorException 
+
+  fwrite(): write of 2111 bytes failed with errno=28 No space left on device
+
+  at /var/www/html/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:134
+    130|      * @param array    $record
+    131|      */
+    132|     protected function streamWrite($stream, array $record): void
+    133|     {
+  > 134|         fwrite($stream, (string) $record['formatted']);
+    135|     }
+    136| 
+    137|     private function customErrorHandler($code, $msg): bool
+    138|     {
+
+      [2m+9 vendor frames [22m
+  10  /var/www/html/app/Exceptions/Handler.php:39
+      Illuminate\Foundation\Exceptions\Handler::report()
+
+      [2m+2 vendor frames [22m
+  13  [internal]:0
+      Illuminate\Foundation\Bootstrap\HandleExceptions::handleException()
+[2021-07-23 10:50:52][44] Processing: App\Jobs\FinishOrder
+[2021-07-23 10:50:54][44] Processed:  App\Jobs\FinishOrder
+[2021-08-04 13:32:20][45] Processing: App\Jobs\FinishOrder
+[2021-08-04 13:32:23][45] Processed:  App\Jobs\FinishOrder
+[2021-08-09 08:41:00][46] Processing: App\Jobs\FinishOrder
+[2021-08-09 08:41:02][46] Processed:  App\Jobs\FinishOrder
+[2021-08-10 16:18:06][47] Processing: App\Jobs\FinishOrder
+[2021-08-10 16:18:06][48] Processing: App\Jobs\FinishOrder
+[2021-08-10 16:18:06][49] Processing: App\Jobs\FinishOrder
+[2021-08-10 16:18:06][50] Processing: App\Jobs\FinishOrder
+[2021-08-10 16:18:06][51] Processing: App\Jobs\FinishOrder
+[2021-08-10 16:18:06][51] Failed:     App\Jobs\FinishOrder
+[2021-08-10 16:18:06][52] Processing: App\Jobs\FinishOrder
+[2021-08-10 16:18:06][52] Failed:     App\Jobs\FinishOrder
+[2021-08-21 08:05:35][53] Processing: App\Jobs\FinishOrder
+[2021-08-21 08:05:38][53] Processed:  App\Jobs\FinishOrder
+[2021-08-27 18:01:14][54] Processing: App\Jobs\FinishOrder
+[2021-08-27 18:01:18][54] Processed:  App\Jobs\FinishOrder
+[2021-08-29 15:11:45][55] Processing: App\Jobs\FinishOrder
+[2021-08-29 15:11:45][56] Processing: App\Jobs\FinishOrder
+[2021-08-29 15:11:45][58] Processing: App\Jobs\FinishOrder
+[2021-08-29 15:11:45][57] Processing: App\Jobs\FinishOrder
+[2021-08-29 15:11:46][55] Processed:  App\Jobs\FinishOrder
+[2021-08-29 15:11:48][56] Processed:  App\Jobs\FinishOrder
+[2021-08-29 15:11:48][57] Processed:  App\Jobs\FinishOrder
+[2021-08-29 15:11:49][58] Processed:  App\Jobs\FinishOrder
+[2021-08-31 12:42:07][59] Processing: App\Jobs\FinishOrder
+[2021-08-31 12:42:11][59] Processed:  App\Jobs\FinishOrder
+[2021-09-01 16:10:21][60] Processing: App\Jobs\FinishOrder
+[2021-09-01 16:10:24][60] Processed:  App\Jobs\FinishOrder
+[2021-09-03 11:06:55][61] Processing: App\Jobs\FinishOrder
+[2021-09-03 11:06:59][61] Processed:  App\Jobs\FinishOrder
+[2021-09-04 05:17:11][62] Processing: App\Jobs\FinishOrder
+[2021-09-04 05:17:14][62] Processed:  App\Jobs\FinishOrder
+[2021-09-04 12:17:28][63] Processing: App\Jobs\FinishOrder
+[2021-09-04 12:17:31][63] Processed:  App\Jobs\FinishOrder
+[2021-09-04 15:53:35][64] Processing: App\Jobs\FinishOrder
+[2021-09-04 15:53:38][64] Processed:  App\Jobs\FinishOrder
+[2021-09-05 04:48:27][65] Processing: App\Jobs\FinishOrder
+[2021-09-05 04:48:29][65] Processed:  App\Jobs\FinishOrder
+[2021-09-07 12:37:56][66] Processing: App\Jobs\FinishOrder
+[2021-09-07 12:37:59][66] Processed:  App\Jobs\FinishOrder
+[2021-09-08 07:05:33][67] Processing: App\Jobs\FinishOrder
+[2021-09-08 07:05:36][67] Processed:  App\Jobs\FinishOrder
+[2021-09-12 07:41:35][68] Processing: App\Jobs\FinishOrder
+[2021-09-12 07:41:36][69] Processing: App\Jobs\FinishOrder
+[2021-09-12 07:41:39][68] Processed:  App\Jobs\FinishOrder
+[2021-09-12 07:41:39][69] Processed:  App\Jobs\FinishOrder
+[2021-09-14 13:26:36][70] Processing: App\Jobs\FinishOrder
+[2021-09-14 13:26:37][71] Processing: App\Jobs\FinishOrder
+[2021-09-14 13:26:38][72] Processing: App\Jobs\FinishOrder
+[2021-09-14 13:26:39][72] Failed:     App\Jobs\FinishOrder
+[2021-10-04 05:18:30][73] Processing: App\Jobs\FinishOrder
+[2021-10-04 05:18:33][73] Processed:  App\Jobs\FinishOrder
+[2021-10-07 16:33:43][74] Processing: App\Jobs\FinishOrder
+[2021-10-07 16:33:45][74] Processed:  App\Jobs\FinishOrder
+[2021-10-10 08:34:28][75] Processing: App\Jobs\FinishOrder
+[2021-10-10 08:34:30][75] Processed:  App\Jobs\FinishOrder
+[2021-10-27 08:02:11][77] Processing: App\Jobs\FinishOrder
+[2021-10-27 08:02:11][76] Processing: App\Jobs\FinishOrder
+[2021-10-27 08:02:11][78] Processing: App\Jobs\FinishOrder
+[2021-10-27 08:02:12][79] Processing: App\Jobs\FinishOrder
+[2021-10-27 08:02:15][78] Processed:  App\Jobs\FinishOrder
+[2021-10-27 08:02:15][76] Processed:  App\Jobs\FinishOrder
+[2021-10-27 08:02:15][77] Processed:  App\Jobs\FinishOrder
+[2021-10-27 08:02:16][79] Processed:  App\Jobs\FinishOrder
+[2021-11-09 20:01:28][80] Processing: App\Jobs\FinishOrder
+[2021-11-09 20:01:33][80] Processed:  App\Jobs\FinishOrder
+[2021-11-10 08:20:07][81] Processing: App\Jobs\FinishOrder
+[2021-11-10 08:20:07][82] Processing: App\Jobs\FinishOrder
+[2021-11-10 08:20:11][82] Processed:  App\Jobs\FinishOrder
+[2021-11-10 08:20:11][81] Processed:  App\Jobs\FinishOrder
+[2021-12-02 21:26:16][83] Processing: App\Jobs\FinishOrder
+[2021-12-02 21:26:18][83] Processed:  App\Jobs\FinishOrder
+[2021-12-11 20:34:14][84] Processing: App\Jobs\FinishOrder
+[2021-12-11 20:34:17][84] Processed:  App\Jobs\FinishOrder
+[2021-12-28 09:44:46][85] Processing: App\Jobs\FinishOrder
+[2021-12-28 09:44:49][85] Processed:  App\Jobs\FinishOrder
+[2022-01-06 06:31:24][86] Processing: App\Jobs\FinishOrder
+[2022-01-06 06:31:32][86] Processed:  App\Jobs\FinishOrder
+[2022-01-11 20:12:34][87] Processing: App\Jobs\StartAuction
+[2022-01-11 20:12:34][87] Processed:  App\Jobs\StartAuction
+[2022-01-11 20:12:59][88] Processing: App\Jobs\EndAuction
+[2022-01-11 20:12:59][89] Processing: App\Jobs\EndAuction
+[2022-01-11 20:12:59][90] Processing: App\Jobs\EndAuction
+[2022-01-11 20:12:59][90] Failed:     App\Jobs\EndAuction
+[2022-01-12 10:22:00][91] Processing: App\Jobs\StartAuction
+[2022-01-12 10:22:00][91] Processed:  App\Jobs\StartAuction
+[2022-01-12 10:22:59][93] Processing: App\Jobs\EndAuction
+[2022-01-12 10:22:59][93] Processed:  App\Jobs\EndAuction
+[2022-01-12 14:23:00][92] Processing: App\Jobs\EndAuction
+[2022-01-12 14:23:00][94] Processing: App\Jobs\EndAuction
+[2022-01-12 14:23:00][95] Processing: App\Jobs\EndAuction
+[2022-01-12 14:23:00][95] Failed:     App\Jobs\EndAuction
+[2022-02-13 13:53:08][96] Processing: App\Jobs\FinishOrder
+[2022-02-13 13:53:17][96] Processed:  App\Jobs\FinishOrder
+[2022-02-15 16:52:13][97] Processing: App\Jobs\FinishOrder
+[2022-02-15 16:52:17][97] Processed:  App\Jobs\FinishOrder
+[2022-03-26 15:51:00][98] Processing: App\Jobs\StartAuction
+[2022-03-26 15:51:01][98] Processed:  App\Jobs\StartAuction
+[2022-03-26 15:51:59][100] Processing: App\Jobs\EndAuction
+[2022-03-26 15:51:59][100] Processed:  App\Jobs\EndAuction
+[2022-03-26 15:52:00][99] Processing: App\Jobs\EndAuction
+[2022-03-26 15:52:01][101] Processing: App\Jobs\EndAuction
+[2022-03-26 15:52:01][102] Processing: App\Jobs\EndAuction
+[2022-03-26 15:52:01][102] Failed:     App\Jobs\EndAuction
+[2022-04-05 12:53:00][103] Processing: App\Jobs\FinishOrder
+[2022-04-05 12:53:03][103] Processed:  App\Jobs\FinishOrder
+[2022-04-08 13:10:01][104] Processing: App\Jobs\StartAuction
+[2022-04-08 13:10:01][104] Processed:  App\Jobs\StartAuction
+[2022-04-08 13:12:01][105] Processing: App\Jobs\EndAuction
+[2022-04-08 13:12:01][106] Processing: App\Jobs\EndAuction
+[2022-04-08 13:12:01][107] Processing: App\Jobs\EndAuction
+[2022-04-08 13:12:01][107] Failed:     App\Jobs\EndAuction
+[2022-04-08 13:12:37][108] Processing: App\Jobs\EndAuction
+[2022-04-08 13:12:37][108] Processed:  App\Jobs\EndAuction
+[2022-04-18 22:36:31][109] Processing: App\Jobs\FinishOrder
+[2022-04-18 22:36:35][109] Processed:  App\Jobs\FinishOrder
+[2022-04-24 13:46:09][110] Processing: App\Jobs\FinishOrder
+[2022-04-24 13:46:11][110] Processed:  App\Jobs\FinishOrder
+[2022-04-24 14:48:55][111] Processing: App\Jobs\FinishOrder
+[2022-04-24 14:48:58][111] Processed:  App\Jobs\FinishOrder
+[2022-04-26 12:29:00][112] Processing: App\Jobs\StartAuction
+[2022-04-26 12:29:00][112] Processed:  App\Jobs\StartAuction
+[2022-04-26 12:31:00][113] Processing: App\Jobs\EndAuction
+[2022-04-26 12:31:00][114] Processing: App\Jobs\EndAuction
+[2022-04-26 12:31:00][115] Processing: App\Jobs\EndAuction
+[2022-04-26 12:31:00][115] Failed:     App\Jobs\EndAuction
+[2022-05-17 17:26:10][116] Processing: App\Jobs\FinishOrder
+[2022-05-17 17:26:13][116] Processed:  App\Jobs\FinishOrder
+[2022-05-19 15:24:01][117] Processing: App\Jobs\FinishOrder
+[2022-05-19 15:24:04][117] Processed:  App\Jobs\FinishOrder
+[2022-05-20 20:40:15][118] Processing: App\Jobs\StartAuction
+[2022-05-20 20:40:15][118] Processed:  App\Jobs\StartAuction
+[2022-05-20 20:45:21][120] Processing: App\Jobs\StartAuction
+[2022-05-20 20:45:21][120] Processed:  App\Jobs\StartAuction
+[2022-05-22 10:27:26][122] Processing: App\Jobs\StartAuction
+[2022-05-22 10:27:26][122] Processed:  App\Jobs\StartAuction
+[2022-05-23 22:20:23][124] Processing: App\Jobs\StartAuction
+[2022-05-23 22:20:23][124] Processed:  App\Jobs\StartAuction
+[2022-05-23 22:25:49][126] Processing: App\Jobs\StartAuction
+[2022-05-23 22:25:49][126] Processed:  App\Jobs\StartAuction
+[2022-05-24 20:25:00][127] Processing: App\Jobs\EndAuction
+[2022-05-24 20:25:00][131] Processing: App\Jobs\EndAuction
+[2022-05-24 20:25:00][132] Processing: App\Jobs\EndAuction
+[2022-05-24 20:25:00][132] Failed:     App\Jobs\EndAuction
+[2022-05-24 21:15:00][128] Processing: App\Jobs\StartAuction
+[2022-05-24 21:15:00][128] Processed:  App\Jobs\StartAuction
+[2022-05-25 08:27:00][123] Processing: App\Jobs\EndAuction
+[2022-05-25 08:27:00][134] Processing: App\Jobs\EndAuction
+[2022-05-25 08:27:00][135] Processing: App\Jobs\EndAuction
+[2022-05-25 08:27:00][135] Failed:     App\Jobs\EndAuction
+[2022-05-25 21:19:00][129] Processing: App\Jobs\StartAuction
+[2022-05-25 21:19:00][129] Processed:  App\Jobs\StartAuction
+[2022-05-26 16:55:00][136] Processing: App\Jobs\StartAuction
+[2022-05-26 16:55:00][136] Processed:  App\Jobs\StartAuction
+[2022-05-26 16:55:00][138] Processing: App\Jobs\EndAuction
+[2022-05-26 16:55:00][139] Processing: App\Jobs\EndAuction
+[2022-05-26 16:55:00][140] Processing: App\Jobs\EndAuction
+[2022-05-26 16:55:00][140] Failed:     App\Jobs\EndAuction
+[2022-05-26 18:40:00][119] Processing: App\Jobs\EndAuction
+[2022-05-26 18:40:00][141] Processing: App\Jobs\EndAuction
+[2022-05-26 18:40:00][142] Processing: App\Jobs\EndAuction
+[2022-05-26 18:40:00][142] Failed:     App\Jobs\EndAuction
+[2022-05-26 21:19:00][137] Processing: App\Jobs\EndAuction
+[2022-05-26 21:19:00][143] Processing: App\Jobs\EndAuction
+[2022-05-26 21:19:00][144] Processing: App\Jobs\EndAuction
+[2022-05-26 21:19:00][144] Failed:     App\Jobs\EndAuction
+[2022-05-26 21:22:00][130] Processing: App\Jobs\StartAuction
+[2022-05-26 21:22:00][130] Processed:  App\Jobs\StartAuction
+[2022-05-27 22:29:19][146] Processing: App\Jobs\StartAuction
+[2022-05-27 22:29:19][146] Processed:  App\Jobs\StartAuction
+[2022-05-28 21:15:01][133] Processing: App\Jobs\EndAuction
+[2022-05-28 21:15:01][148] Processing: App\Jobs\EndAuction
+[2022-05-28 21:15:01][149] Processing: App\Jobs\EndAuction
+[2022-05-28 21:15:01][149] Failed:     App\Jobs\EndAuction
+[2022-05-30 13:15:56][150] Processing: App\Jobs\StartAuction
+[2022-05-30 13:15:56][150] Processed:  App\Jobs\StartAuction
+[2022-05-30 20:29:00][147] Processing: App\Jobs\EndAuction
+[2022-05-30 20:29:00][152] Processing: App\Jobs\EndAuction
+[2022-05-30 20:29:00][153] Processing: App\Jobs\EndAuction
+[2022-05-30 20:29:00][153] Failed:     App\Jobs\EndAuction
+[2022-05-30 21:22:00][145] Processing: App\Jobs\EndAuction
+[2022-05-30 21:22:00][154] Processing: App\Jobs\EndAuction
+[2022-05-30 21:22:00][155] Processing: App\Jobs\EndAuction
+[2022-05-30 21:22:00][155] Failed:     App\Jobs\EndAuction
+[2022-05-31 11:15:00][151] Processing: App\Jobs\EndAuction
+[2022-05-31 11:15:00][156] Processing: App\Jobs\EndAuction
+[2022-05-31 11:15:00][157] Processing: App\Jobs\EndAuction
+[2022-05-31 11:15:00][157] Failed:     App\Jobs\EndAuction
+[2022-05-31 18:45:00][121] Processing: App\Jobs\EndAuction
+[2022-05-31 18:45:00][158] Processing: App\Jobs\EndAuction
+[2022-05-31 18:45:00][159] Processing: App\Jobs\EndAuction
+[2022-05-31 18:45:00][159] Failed:     App\Jobs\EndAuction
+[2022-05-31 20:20:00][125] Processing: App\Jobs\EndAuction
+[2022-05-31 20:20:00][160] Processing: App\Jobs\EndAuction
+[2022-05-31 20:20:00][161] Processing: App\Jobs\EndAuction
+[2022-05-31 20:20:00][161] Failed:     App\Jobs\EndAuction
+[2022-06-02 17:32:01][162] Processing: App\Jobs\StartAuction
+[2022-06-02 17:32:01][162] Processed:  App\Jobs\StartAuction
+[2022-06-03 17:35:00][163] Processing: App\Jobs\EndAuction
+[2022-06-03 17:35:00][164] Processing: App\Jobs\EndAuction
+[2022-06-03 17:35:00][165] Processing: App\Jobs\EndAuction
+[2022-06-03 17:35:00][165] Failed:     App\Jobs\EndAuction
+[2022-06-07 10:02:59][166] Processing: App\Jobs\StartAuction
+[2022-06-07 10:02:59][166] Processed:  App\Jobs\StartAuction
+[2022-06-10 13:20:25][168] Processing: App\Jobs\FinishOrder
+[2022-06-10 13:20:30][168] Processed:  App\Jobs\FinishOrder
+[2022-06-11 11:50:32][170] Processing: App\Jobs\StartAuction
+[2022-06-11 11:50:32][170] Processed:  App\Jobs\StartAuction
+[2022-06-11 11:55:00][171] Processing: App\Jobs\EndAuction
+[2022-06-11 11:55:00][172] Processing: App\Jobs\EndAuction
+[2022-06-11 11:55:00][173] Processing: App\Jobs\EndAuction
+[2022-06-11 11:55:00][173] Failed:     App\Jobs\EndAuction
+[2022-06-11 19:16:54][174] Processing: App\Jobs\FinishOrder
+[2022-06-11 19:17:00][174] Processed:  App\Jobs\FinishOrder
+[2022-06-12 09:18:00][169] Processing: App\Jobs\StartAuction
+[2022-06-12 09:18:00][169] Processed:  App\Jobs\StartAuction
+[2022-06-13 09:18:00][175] Processing: App\Jobs\EndAuction
+[2022-06-13 09:18:00][176] Processing: App\Jobs\EndAuction
+[2022-06-13 09:18:00][177] Processing: App\Jobs\EndAuction
+[2022-06-13 09:18:00][177] Failed:     App\Jobs\EndAuction
+[2022-06-14 12:51:35][182] Processing: App\Jobs\StartAuction
+[2022-06-14 12:51:35][182] Processed:  App\Jobs\StartAuction
+[2022-06-14 12:52:59][184] Processing: App\Jobs\EndAuction
+[2022-06-14 12:52:59][184] Processed:  App\Jobs\EndAuction
+[2022-06-14 12:53:00][183] Processing: App\Jobs\EndAuction
+[2022-06-14 12:53:00][185] Processing: App\Jobs\EndAuction
+[2022-06-14 12:53:00][186] Processing: App\Jobs\EndAuction
+[2022-06-14 12:53:00][186] Failed:     App\Jobs\EndAuction
+[2022-06-14 12:56:01][187] Processing: App\Jobs\StartAuction
+[2022-06-14 12:56:01][187] Processed:  App\Jobs\StartAuction
+[2022-06-14 12:57:01][188] Processing: App\Jobs\EndAuction
+[2022-06-14 12:57:01][188] Processed:  App\Jobs\EndAuction
+[2022-06-14 12:57:01][189] Processing: App\Jobs\StartAuction
+[2022-06-14 12:57:01][189] Processed:  App\Jobs\StartAuction
+[2022-06-14 12:58:01][190] Processing: App\Jobs\EndAuction
+[2022-06-14 12:58:01][190] Processed:  App\Jobs\EndAuction
+[2022-06-14 13:01:01][191] Processing: App\Jobs\StartAuction
+[2022-06-14 13:01:01][191] Processed:  App\Jobs\StartAuction
+[2022-06-14 13:02:01][192] Processing: App\Jobs\EndAuction
+[2022-06-14 13:02:01][192] Processed:  App\Jobs\EndAuction
+[2022-06-14 13:05:01][193] Processing: App\Jobs\StartAuction
+[2022-06-14 13:05:01][193] Processed:  App\Jobs\StartAuction
+[2022-06-14 13:06:01][194] Processing: App\Jobs\EndAuction
+[2022-06-14 13:06:01][194] Processed:  App\Jobs\EndAuction
+[2022-06-14 13:38:00][195] Processing: App\Jobs\StartAuction
+[2022-06-14 13:38:00][195] Processed:  App\Jobs\StartAuction
+[2022-06-14 13:39:00][196] Processing: App\Jobs\EndAuction
+[2022-06-14 13:39:00][196] Processed:  App\Jobs\EndAuction
+[2022-06-14 13:46:01][197] Processing: App\Jobs\StartAuction
+[2022-06-14 13:46:01][197] Processed:  App\Jobs\StartAuction
+[2022-06-14 13:47:01][198] Processing: App\Jobs\EndAuction
+[2022-06-14 13:47:01][198] Processed:  App\Jobs\EndAuction
+[2022-06-14 18:46:01][178] Processing: App\Jobs\StartAuction
+[2022-06-14 18:46:01][178] Processed:  App\Jobs\StartAuction
+[2022-06-14 20:02:00][200] Processing: App\Jobs\StartAuction
+[2022-06-14 20:02:00][200] Processed:  App\Jobs\StartAuction
+[2022-06-14 20:03:00][201] Processing: App\Jobs\EndAuction
+[2022-06-14 20:03:00][201] Processed:  App\Jobs\EndAuction
+[2022-06-14 20:09:40][202] Processing: App\Jobs\StartAuction
+[2022-06-14 20:09:40][202] Processed:  App\Jobs\StartAuction
+[2022-06-15 16:43:32][208] Processing: App\Jobs\StartAuction
+[2022-06-15 16:43:32][208] Processed:  App\Jobs\StartAuction
+[2022-06-15 16:44:23][211] Processing: App\Jobs\StartAuction
+[2022-06-15 16:44:23][211] Processed:  App\Jobs\StartAuction
+[2022-06-15 18:09:00][204] Processing: App\Jobs\StartAuction
+[2022-06-15 18:09:00][204] Processed:  App\Jobs\StartAuction
+[2022-06-15 18:10:00][206] Processing: App\Jobs\StartAuction
+[2022-06-15 18:10:00][206] Processed:  App\Jobs\StartAuction
+[2022-06-15 18:15:54][215] Processing: App\Jobs\FinishOrder
+[2022-06-15 18:15:58][215] Processed:  App\Jobs\FinishOrder
+[2022-06-16 14:43:00][210] Processing: App\Jobs\StartAuction
+[2022-06-16 14:43:00][210] Processed:  App\Jobs\StartAuction
+[2022-06-16 18:10:00][205] Processing: App\Jobs\StartAuction
+[2022-06-16 18:10:00][205] Processed:  App\Jobs\StartAuction
+[2022-06-16 18:47:00][181] Processing: App\Jobs\StartAuction
+[2022-06-16 18:47:01][181] Processed:  App\Jobs\StartAuction
+[2022-06-17 13:32:20][219] Processing: App\Jobs\StartAuction
+[2022-06-17 13:32:20][219] Processed:  App\Jobs\StartAuction
+[2022-06-18 11:32:00][220] Processing: App\Jobs\EndAuction
+[2022-06-18 11:32:00][221] Processing: App\Jobs\EndAuction
+[2022-06-18 11:32:00][222] Processing: App\Jobs\EndAuction
+[2022-06-18 11:32:00][222] Failed:     App\Jobs\EndAuction
+[2022-06-18 18:46:01][179] Processing: App\Jobs\StartAuction
+[2022-06-18 18:46:01][179] Processed:  App\Jobs\StartAuction
+[2022-06-21 14:43:00][209] Processing: App\Jobs\EndAuction
+[2022-06-21 14:43:00][224] Processing: App\Jobs\EndAuction
+[2022-06-21 14:43:00][225] Processing: App\Jobs\EndAuction
+[2022-06-21 14:43:00][225] Failed:     App\Jobs\EndAuction
+[2022-06-21 18:09:00][213] Processing: App\Jobs\EndAuction
+[2022-06-21 18:09:00][213] Processed:  App\Jobs\EndAuction
+[2022-06-22 08:02:00][167] Processing: App\Jobs\EndAuction
+[2022-06-22 08:02:00][226] Processing: App\Jobs\EndAuction
+[2022-06-22 08:02:00][227] Processing: App\Jobs\EndAuction
+[2022-06-22 08:02:00][227] Failed:     App\Jobs\EndAuction
+[2022-06-22 14:42:00][207] Processing: App\Jobs\StartAuction
+[2022-06-22 14:42:00][207] Processed:  App\Jobs\StartAuction
+[2022-06-22 14:44:00][212] Processing: App\Jobs\EndAuction
+[2022-06-22 14:44:00][212] Processed:  App\Jobs\EndAuction
+[2022-06-22 18:09:00][203] Processing: App\Jobs\EndAuction
+[2022-06-22 18:09:00][229] Processing: App\Jobs\EndAuction
+[2022-06-22 18:09:00][230] Processing: App\Jobs\EndAuction
+[2022-06-22 18:09:00][230] Failed:     App\Jobs\EndAuction
+[2022-06-22 18:46:00][223] Processing: App\Jobs\EndAuction
+[2022-06-22 18:46:01][231] Processing: App\Jobs\EndAuction
+[2022-06-22 18:46:01][232] Processing: App\Jobs\EndAuction
+[2022-06-22 18:46:01][232] Failed:     App\Jobs\EndAuction
+[2022-06-22 18:47:00][218] Processing: App\Jobs\EndAuction
+[2022-06-22 18:47:01][233] Processing: App\Jobs\EndAuction
+[2022-06-22 18:47:01][234] Processing: App\Jobs\EndAuction
+[2022-06-22 18:47:01][234] Failed:     App\Jobs\EndAuction
+[2022-06-23 13:00:37][235] Processing: App\Jobs\StartAuction
+[2022-06-23 13:00:37][235] Processed:  App\Jobs\StartAuction
+[2022-06-23 13:01:07][237] Processing: App\Jobs\StartAuction
+[2022-06-23 13:01:07][237] Processed:  App\Jobs\StartAuction
+[2022-06-23 17:58:29][239] Processing: App\Jobs\StartAuction
+[2022-06-23 17:58:29][239] Processed:  App\Jobs\StartAuction
+[2022-06-23 18:02:37][241] Processing: App\Jobs\StartAuction
+[2022-06-23 18:02:37][241] Processed:  App\Jobs\StartAuction
+[2022-06-23 18:02:37][242] Processing: App\Jobs\EndAuction
+[2022-06-23 18:02:37][243] Processing: App\Jobs\EndAuction
+[2022-06-23 18:02:37][244] Processing: App\Jobs\EndAuction
+[2022-06-23 18:02:37][244] Failed:     App\Jobs\EndAuction
+[2022-06-23 18:05:03][245] Processing: App\Jobs\StartAuction
+[2022-06-23 18:05:03][245] Processed:  App\Jobs\StartAuction
+[2022-06-23 18:05:03][246] Processing: App\Jobs\EndAuction
+[2022-06-23 18:05:03][247] Processing: App\Jobs\EndAuction
+[2022-06-23 18:05:03][248] Processing: App\Jobs\EndAuction
+[2022-06-23 18:05:03][248] Failed:     App\Jobs\EndAuction
+[2022-06-23 18:06:21][249] Processing: App\Jobs\StartAuction
+[2022-06-23 18:06:21][249] Processed:  App\Jobs\StartAuction
+[2022-06-23 18:06:21][250] Processing: App\Jobs\EndAuction
+[2022-06-23 18:06:21][251] Processing: App\Jobs\EndAuction
+[2022-06-23 18:06:21][252] Processing: App\Jobs\EndAuction
+[2022-06-23 18:06:21][252] Failed:     App\Jobs\EndAuction
+[2022-06-23 18:11:40][253] Processing: App\Jobs\StartAuction
+[2022-06-23 18:11:40][253] Processed:  App\Jobs\StartAuction
+[2022-06-23 18:11:40][254] Processing: App\Jobs\EndAuction
+[2022-06-23 18:11:40][255] Processing: App\Jobs\EndAuction
+[2022-06-23 18:11:40][256] Processing: App\Jobs\EndAuction
+[2022-06-23 18:11:40][256] Failed:     App\Jobs\EndAuction
+[2022-06-24 00:16:19][257] Processing: App\Jobs\StartAuction
+[2022-06-24 00:16:19][257] Processed:  App\Jobs\StartAuction
+[2022-06-24 10:15:00][258] Processing: App\Jobs\EndAuction
+[2022-06-24 10:15:00][258] Processed:  App\Jobs\EndAuction
+[2022-06-24 14:42:00][228] Processing: App\Jobs\EndAuction
+[2022-06-24 14:42:00][259] Processing: App\Jobs\EndAuction
+[2022-06-24 14:42:00][260] Processing: App\Jobs\EndAuction
+[2022-06-24 14:42:00][260] Failed:     App\Jobs\EndAuction
+[2022-06-24 15:58:00][240] Processing: App\Jobs\EndAuction
+[2022-06-24 15:58:00][240] Processed:  App\Jobs\EndAuction
+[2022-06-24 18:25:12][261] Processing: App\Jobs\StartAuction
+[2022-06-24 18:25:12][261] Processed:  App\Jobs\StartAuction
+[2022-06-24 18:25:12][262] Processing: App\Jobs\EndAuction
+[2022-06-24 18:25:12][263] Processing: App\Jobs\EndAuction
+[2022-06-24 18:25:12][264] Processing: App\Jobs\EndAuction
+[2022-06-24 18:25:12][264] Failed:     App\Jobs\EndAuction
+[2022-06-24 18:46:00][180] Processing: App\Jobs\StartAuction
+[2022-06-24 18:46:00][180] Processed:  App\Jobs\StartAuction
+[2022-06-24 18:46:00][265] Processing: App\Jobs\EndAuction
+[2022-06-24 18:46:00][266] Processing: App\Jobs\EndAuction
+[2022-06-24 18:46:00][267] Processing: App\Jobs\EndAuction
+[2022-06-24 18:46:01][267] Failed:     App\Jobs\EndAuction
+[2022-06-27 11:00:01][236] Processing: App\Jobs\EndAuction
+[2022-06-27 11:00:01][268] Processing: App\Jobs\EndAuction
+[2022-06-27 11:00:01][269] Processing: App\Jobs\EndAuction
+[2022-06-27 11:00:01][269] Failed:     App\Jobs\EndAuction
+[2022-06-27 11:01:01][238] Processing: App\Jobs\EndAuction
+[2022-06-27 11:01:01][238] Processed:  App\Jobs\EndAuction
+[2022-06-27 15:02:55][270] Processing: App\Jobs\StartAuction
+[2022-06-27 15:02:56][270] Processed:  App\Jobs\StartAuction
+[2022-06-27 16:02:00][271] Processing: App\Jobs\EndAuction
+[2022-06-27 16:02:00][271] Processed:  App\Jobs\EndAuction
+[2022-06-27 17:00:17][272] Processing: App\Jobs\StartAuction
+[2022-06-27 17:00:17][272] Processed:  App\Jobs\StartAuction
+[2022-06-27 17:05:27][274] Processing: App\Jobs\StartAuction
+[2022-06-27 17:05:27][274] Processed:  App\Jobs\StartAuction
+[2022-06-27 17:05:27][275] Processing: App\Jobs\EndAuction
+[2022-06-27 17:05:27][276] Processing: App\Jobs\EndAuction
+[2022-06-27 17:05:27][277] Processing: App\Jobs\EndAuction
+[2022-06-27 17:05:27][277] Failed:     App\Jobs\EndAuction
+[2022-06-27 18:00:00][273] Processing: App\Jobs\EndAuction
+[2022-06-27 18:00:00][273] Processed:  App\Jobs\EndAuction
+[2022-06-28 14:31:21][278] Processing: App\Jobs\StartAuction
+[2022-06-28 14:31:21][278] Processed:  App\Jobs\StartAuction
+[2022-06-28 14:43:00][216] Processing: App\Jobs\EndAuction
+[2022-06-28 14:43:00][280] Processing: App\Jobs\EndAuction
+[2022-06-28 14:43:00][281] Processing: App\Jobs\EndAuction
+[2022-06-28 14:43:00][281] Failed:     App\Jobs\EndAuction
+[2022-06-28 16:31:00][279] Processing: App\Jobs\EndAuction
+[2022-06-28 16:31:00][279] Processed:  App\Jobs\EndAuction
+[2022-06-28 18:10:00][217] Processing: App\Jobs\EndAuction
+[2022-06-28 18:10:00][282] Processing: App\Jobs\EndAuction
+[2022-06-28 18:10:00][283] Processing: App\Jobs\EndAuction
+[2022-06-28 18:10:00][283] Failed:     App\Jobs\EndAuction
+[2022-06-28 18:46:00][199] Processing: App\Jobs\EndAuction
+[2022-06-28 18:46:01][284] Processing: App\Jobs\EndAuction
+[2022-06-28 18:46:01][285] Processing: App\Jobs\EndAuction
+[2022-06-28 18:46:01][285] Failed:     App\Jobs\EndAuction
+[2022-06-29 18:10:00][214] Processing: App\Jobs\EndAuction
+[2022-06-29 18:10:00][286] Processing: App\Jobs\EndAuction
+[2022-06-29 18:10:00][287] Processing: App\Jobs\EndAuction
+[2022-06-29 18:10:00][287] Failed:     App\Jobs\EndAuction
+[2022-08-16 18:16:53][288] Processing: App\Jobs\StartAuction
+[2022-08-16 18:16:54][288] Processed:  App\Jobs\StartAuction
+[2022-08-16 18:17:00][289] Processing: App\Jobs\EndAuction
+[2022-08-16 18:17:00][290] Processing: App\Jobs\EndAuction
+[2022-08-16 18:17:00][291] Processing: App\Jobs\EndAuction
+[2022-08-16 18:17:00][291] Failed:     App\Jobs\EndAuction
+[2022-08-16 18:31:50][292] Processing: App\Jobs\StartAuction
+[2022-08-16 18:31:50][292] Processed:  App\Jobs\StartAuction
+[2022-08-16 18:31:50][293] Processing: App\Jobs\EndAuction
+[2022-08-16 18:31:50][294] Processing: App\Jobs\EndAuction
+[2022-08-16 18:31:50][295] Processing: App\Jobs\EndAuction
+[2022-08-16 18:31:50][295] Failed:     App\Jobs\EndAuction
+[2022-08-16 18:39:32][296] Processing: App\Jobs\StartAuction
+[2022-08-16 18:39:32][296] Processed:  App\Jobs\StartAuction
+[2022-08-16 18:39:32][297] Processing: App\Jobs\EndAuction
+[2022-08-16 18:39:32][298] Processing: App\Jobs\EndAuction
+[2022-08-16 18:39:32][299] Processing: App\Jobs\EndAuction
+[2022-08-16 18:39:32][299] Failed:     App\Jobs\EndAuction
+[2022-08-18 21:41:57][300] Processing: App\Jobs\StartAuction
+[2022-08-18 21:41:57][300] Processed:  App\Jobs\StartAuction
+[2022-08-19 11:28:36][302] Processing: App\Jobs\StartAuction
+[2022-08-19 11:28:36][302] Processed:  App\Jobs\StartAuction
+[2022-08-19 11:44:25][304] Processing: App\Jobs\StartAuction
+[2022-08-19 11:44:25][304] Processed:  App\Jobs\StartAuction
+[2022-08-19 11:44:25][305] Processing: App\Jobs\EndAuction
+[2022-08-19 11:44:25][306] Processing: App\Jobs\EndAuction
+[2022-08-19 11:44:25][307] Processing: App\Jobs\EndAuction
+[2022-08-19 11:44:25][307] Failed:     App\Jobs\EndAuction
+[2022-08-19 11:46:58][308] Processing: App\Jobs\StartAuction
+[2022-08-19 11:46:58][308] Processed:  App\Jobs\StartAuction
+[2022-08-19 11:56:37][310] Processing: App\Jobs\StartAuction
+[2022-08-19 11:56:37][310] Processed:  App\Jobs\StartAuction
+[2022-08-19 12:43:00][312] Processing: App\Jobs\StartAuction
+[2022-08-19 12:43:00][312] Processed:  App\Jobs\StartAuction
+[2022-08-19 14:28:28][314] Processing: App\Jobs\StartAuction
+[2022-08-19 14:28:28][314] Processed:  App\Jobs\StartAuction
+[2022-08-19 14:39:39][316] Processing: App\Jobs\StartAuction
+[2022-08-19 14:39:39][316] Processed:  App\Jobs\StartAuction
+[2022-08-19 14:46:55][318] Processing: App\Jobs\StartAuction
+[2022-08-19 14:46:55][318] Processed:  App\Jobs\StartAuction
+[2022-08-19 19:41:00][301] Processing: App\Jobs\EndAuction
+[2022-08-19 19:41:00][320] Processing: App\Jobs\EndAuction
+[2022-08-19 19:41:00][321] Processing: App\Jobs\EndAuction
+[2022-08-19 19:41:00][321] Failed:     App\Jobs\EndAuction
+[2022-08-19 20:28:01][315] Processing: App\Jobs\EndAuction
+[2022-08-19 20:28:01][322] Processing: App\Jobs\EndAuction
+[2022-08-19 20:28:01][323] Processing: App\Jobs\EndAuction
+[2022-08-19 20:28:01][323] Failed:     App\Jobs\EndAuction
+[2022-08-19 20:46:00][319] Processing: App\Jobs\EndAuction
+[2022-08-19 20:46:00][324] Processing: App\Jobs\EndAuction
+[2022-08-19 20:46:00][325] Processing: App\Jobs\EndAuction
+[2022-08-19 20:46:00][325] Failed:     App\Jobs\EndAuction
+[2022-08-19 20:52:00][313] Processing: App\Jobs\EndAuction
+[2022-08-19 20:52:00][326] Processing: App\Jobs\EndAuction
+[2022-08-19 20:52:00][327] Processing: App\Jobs\EndAuction
+[2022-08-19 20:52:00][327] Failed:     App\Jobs\EndAuction
+[2022-08-20 09:56:01][311] Processing: App\Jobs\EndAuction
+[2022-08-20 09:56:01][328] Processing: App\Jobs\EndAuction
+[2022-08-20 09:56:01][329] Processing: App\Jobs\EndAuction
+[2022-08-20 09:56:01][329] Failed:     App\Jobs\EndAuction
+[2022-08-20 11:46:01][309] Processing: App\Jobs\EndAuction
+[2022-08-20 11:46:01][330] Processing: App\Jobs\EndAuction
+[2022-08-20 11:46:01][331] Processing: App\Jobs\EndAuction
+[2022-08-20 11:46:01][331] Failed:     App\Jobs\EndAuction
+[2022-08-20 12:39:00][317] Processing: App\Jobs\EndAuction
+[2022-08-20 12:39:00][317] Processed:  App\Jobs\EndAuction
+[2022-08-26 19:30:09][332] Processing: App\Jobs\StartAuction
+[2022-08-26 19:30:09][332] Processed:  App\Jobs\StartAuction
+[2022-08-27 19:30:00][333] Processing: App\Jobs\EndAuction
+[2022-08-27 19:30:00][334] Processing: App\Jobs\EndAuction
+[2022-08-27 19:30:00][335] Processing: App\Jobs\EndAuction
+[2022-08-27 19:30:00][335] Failed:     App\Jobs\EndAuction
+[2022-08-28 07:52:10][336] Processing: App\Jobs\FinishOrder
+[2022-08-28 07:52:13][336] Processed:  App\Jobs\FinishOrder
+[2022-08-28 11:28:01][303] Processing: App\Jobs\EndAuction
+[2022-08-28 11:28:01][337] Processing: App\Jobs\EndAuction
+[2022-08-28 11:28:01][338] Processing: App\Jobs\EndAuction
+[2022-08-28 11:28:01][338] Failed:     App\Jobs\EndAuction
+[2022-10-10 21:40:00][339] Processing: App\Jobs\StartAuction
+[2022-10-10 21:40:00][339] Processed:  App\Jobs\StartAuction
+[2022-10-28 21:41:00][340] Processing: App\Jobs\EndAuction
+[2022-10-28 21:41:00][341] Processing: App\Jobs\EndAuction
+[2022-10-28 21:41:00][342] Processing: App\Jobs\EndAuction
+[2022-10-28 21:41:00][342] Failed:     App\Jobs\EndAuction
+[2022-12-21 18:09:01][343] Processing: App\Jobs\FinishOrder
+[2022-12-21 18:09:04][343] Processed:  App\Jobs\FinishOrder
+[2022-12-27 14:12:27][344] Processing: App\Jobs\FinishOrder
+[2022-12-27 14:12:31][344] Processed:  App\Jobs\FinishOrder
+[2023-02-22 11:17:31][345] Processing: App\Jobs\FinishOrder
+[2023-02-22 11:17:34][345] Processed:  App\Jobs\FinishOrder
+[2023-10-09 10:49:31][346] Processing: App\Jobs\FinishOrder
+[2023-10-09 10:49:35][346] Processed:  App\Jobs\FinishOrder
+[2023-10-24 21:22:45][347] Processing: App\Jobs\FinishOrder
+[2023-10-24 21:22:47][348] Processing: App\Jobs\FinishOrder
+[2023-10-24 21:22:48][349] Processing: App\Jobs\FinishOrder
+[2023-10-24 21:22:49][349] Failed:     App\Jobs\FinishOrder
+[2023-10-26 20:09:11][350] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:09:11][351] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:09:11][352] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:09:11][352] Failed:     App\Jobs\FinishOrder
+[2023-10-26 20:43:06][353] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:43:08][354] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:43:09][355] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:43:10][355] Failed:     App\Jobs\FinishOrder
+[2023-10-26 20:57:32][356] Processing: App\Jobs\FinishOrder
+[2023-10-26 20:57:36][356] Processed:  App\Jobs\FinishOrder
